@@ -8,3 +8,4 @@ Character Token is first and foremost a backend application to enable store and 
 
 This also enables us to be agile in how we go about building this out.
 
+![Character Token Explained](/images/The Character Token Primary Use Case - Page 2.png|Character Token Primary Use Case)
